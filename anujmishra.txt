@@ -1,1 +1,3 @@
 Anuj Dileep Mishra 
+BTAI25O1021
+i learned about github and numpy 
